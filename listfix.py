@@ -49,14 +49,14 @@ with open("outfile.csv",'w',newline='') as outfile:
     writer.writerows(output)
 
 
-wordarray = "wordarray= ("
+wordarray = "wordarray=("
 for word in wordlist:
     wordarray+= " '" + word.upper() + "' "
 endline =  " )"
 wordarray+=endline
 #print(wordarray)
 
-meaningarray= 'meaningarray= ('
+meaningarray= 'meaningarray=('
 for definition in deflist:
     meaningarray+= ' "' + definition.upper() + '" '
 endline =  " )"
